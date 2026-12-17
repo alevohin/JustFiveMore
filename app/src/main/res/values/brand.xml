@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name" translatable="false">Just Five More</string>
+    <color name="brand_lime">#CEFA60</color>
+</resources>

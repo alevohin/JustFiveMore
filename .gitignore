@@ -1,0 +1,43 @@
+# Android Studio and local build output
+.gradle/
+.idea/
+*.iml
+local.properties
+build/
+dist/
+*.apk
+*.aab
+*.idsig
+*.hprof
+.cxx/
+.externalNativeBuild/
+!gradle/wrapper/gradle-wrapper.jar
+
+# Private signing and service configuration
+.env
+.env.*
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+*.key
+pass
+keystore.properties
+signing.properties
+secrets.properties
+google-services.json
+*service-account*.json
+credentials*.json
+
+# Private workout data and local generation tools
+*.vis
+*.db
+*.db-*
+*.sqlite*
+*.pt
+*.onnx
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
